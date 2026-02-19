@@ -1,0 +1,98 @@
+You are tasked with creating a new changelog entry for AdagioRH following the exact structure and format of existing changelogs.
+
+## Context:
+Review the existing changelog files in this repository:
+- 2025-07-05/changelog.mdx
+- 2025-08-24/changelog.mdx
+- 2025-09-28/changelog.mdx
+
+## Structure:
+Each changelog file follows this format:
+1. Title: `# 📅 YYYY-MM-DD`
+2. Sections organized by module with emoji icons
+3. Each entry uses bullet points with consistent tags:
+   - **Nueva Funcionalidad:** (New Feature)
+   - **Mejora:** (Improvement)
+   - **Corrección:** (Fix/Bugfix)
+   - **Fix:** (Alternative fix tag)
+   - **Nueva Configuración:** (New Configuration)
+
+## Module Categories (with emojis):
+- 💵 Módulo de Nómina
+- 🕒 Módulo de Asistencia
+- 🎯 Módulo de Evaluaciones 360
+- 👥 Módulo de Colaboradores
+- 🌐 Módulo de Intranet
+- ⚙️ Módulo de Configuraciones
+- 🔒 Módulo de Seguridad
+- 🧑‍💼 Módulo de Reclutamiento
+- 🧾 Módulo de SAT
+- 🔍 Módulo de Auditoria
+- 🗓️ Módulo de Calendario
+- 🔐 Módulo de Login
+- 📝 Módulo de Norma35
+- 📈 Módulo de Información Direccional
+- 🚀 Mejoras en General (for general improvements)
+
+## Instructions:
+1. Create a new folder named with the date format: `YYYY-MM-DD`
+2. Inside that folder, create a file named `changelog.mdx`
+3. Follow the exact formatting and structure from the examples
+4. Use appropriate emoji icons for each module
+5. Maintain consistent bullet point formatting with proper markdown
+6. Group related changes under their respective modules
+7. End the file with a blank line
+
+## Task:
+Now, I will provide you with raw changelog data. Your job is to:
+1. Parse the information
+2. Organize it by modules
+3. Format it according to the established structure
+4. Generate the MDX file in the correct location
+
+Provide the changelog data you want formatted.
+
+
+Example: 
+Intranet
+Nuevas funcionalidades
+Notificaciones por correo para Solicitudes de Permisos y Actualización de Datos, incluyendo versiones para jefe y colaborador.
+Soporte para comentarios, autorizaciones y rechazos, tanto en solicitudes de permisos como en solicitudes de actualización de datos.
+Envío de notificaciones diferenciadas según el rol del destinatario (colaborador o jefe).
+Correcciones y refactorización
+Refactorización integral de las notificaciones de solicitudes de préstamos, abarcando:
+Solicitud y modificación tanto para jefe como colaborador.
+Comentarios, autorizaciones y rechazos en el flujo de aprobación.
+:stopwatch: Asistencia
+Nuevas funcionalidades
+Nuevos endpoints en la API de Asistencia para la administración de:
+Catálogo de horarios y turnos.
+Asignación de horarios a colaboradores.
+Correcciones
+Ajuste en el calendario al modificar la fecha de una incapacidad existente.
+Corrección en la visualización de solicitudes grupales de incidencias y ausentismos.
+Mejora en la identificación de checadas automáticas o manuales dentro del calendario diario.
+:bar_chart: Monitor
+Nueva funcionalidad
+Implementación del nuevo Monitor de Checadas, que permite consultar y supervisar los registros de entrada y salida de los colaboradores en tiempo real.
+:jigsaw: Evaluaciones 360
+Nueva funcionalidad
+Refactorización completa del módulo 9Box, incorporando:
+Persistencia de información entre sesiones.
+Sección de comentarios generales por colaborador y por competencia.
+Calibración directa desde la interfaz.
+:briefcase: Nómina
+Nuevas funcionalidades
+Opción para mover finiquitos entre periodos.
+Selección del movimiento afiliatorio en finiquitos para tomar la fecha de antigüedad.
+Nueva configuración para definir los conceptos incluidos en los días pagados del timbrado.
+Correcciones
+Ajuste en el cálculo de IMSS para considerar los salarios mínimos fronterizos.
+:busts_in_silhouette: Colaboradores
+Mejoras
+Incremento en el tamaño del campo descripción en el catálogo de tipos de documentos de contratos.
+Correcciones
+Corrección en la visualización de cumpleaños de colaboradores en la intranet.
+:mortar_board: Capacitación
+Corrección
+Solucionado el problema en la calendarización de cursos, donde los eventos podían desaparecer en la vista del calendario.
